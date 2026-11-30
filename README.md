@@ -1,28 +1,10 @@
 # Daemoon
 
-**One login. Every infrastructure. Built for AI coding agents.**
-
-[daemoon.dev](https://daemoon.dev) · MCP server · Vercel · GitHub · Cloudflare · Supabase · GCP
+**One login. Every infrastructure. Built for AI coding agents..dev](https://daemoon.dev) · MCP server · Vercel · GitHub · Cloudflare · Supabase · GCP
 
 ---
 
-Daemoon is the simplest way to give your AI coding agent (Claude Code, Cursor, etc.) access to all your dev infrastructure. Connect each provider **once** in your browser, then any agent gets unified, secure tool access via a single MCP token.
-
-## Why
-
-You're prototyping with Claude Code. The agent wants to deploy a Vercel project, create a Supabase table, push a GitHub branch. Today you paste five different tokens into five different config files — and every new agent / repo / teammate starts over.
-
-Daemoon ends that. One sign-in connects everything. One token wires the agent.
-
-```
-[You]                                    [Daemoon]                   [Providers]
-  │                                          │                            │
-  ├── Sign in once (Google) ─────────────────▶                            │
-  ├── Connect Vercel · GitHub · CF · Supabase ▶─── OAuth · PAT ───────────▶
-  ├── Generate MCP token ────────────────────▶                            │
-  │                                          │                            │
-  ▼                                          ▼                            ▼
- Claude Code / Cursor / any MCP client ⇄ /api/mcp ⇄ vault ⇄ live provider APIs
+Daemoon is the simplest way to give your 
 ```
 
 ## Install
